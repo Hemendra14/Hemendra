@@ -4,3 +4,26 @@
 @media(max-width:1000px){.topbar{padding:0 5%}.hero{padding-left:6%;padding-right:6%}.section{padding-left:7%;padding-right:7%}.expertise-grid{grid-template-columns:repeat(2,1fr)}.skill-card{min-height:300px}.portrait-frame{width:82%;height:420px}.orbit{width:420px;height:420px}.project-grid{grid-template-columns:1fr 1fr}.project-large{grid-column:1/-1;min-height:260px}.nav{gap:20px}}
 @media(max-width:700px){html{scroll-padding-top:70px}.topbar{height:72px;padding:0 6%}.brand-name small{font-size:8px}.menu-toggle{display:flex;flex-direction:column;gap:6px;padding:10px}.menu-toggle span{width:23px;height:1px;background:white}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#142235;padding:22px 6% 28px;flex-direction:column;align-items:flex-start;gap:22px;border-top:1px solid #344456}.nav.open{display:flex}.nav .nav-contact{padding:11px 14px}.hero{display:flex;flex-direction:column;padding:56px 7% 25px;min-height:0}.hero h1{font-size:clamp(46px,12vw,68px)}.hero-kicker{margin-top:28px;font-size:8px}.hero-intro{font-size:13px}.hero-proof{gap:18px;margin-top:35px}.hero-proof strong{font-size:14px}.hero-proof span{font-size:9px}.hero-visual{min-height:420px;margin-top:22px}.portrait-frame{width:72%;height:390px}.orbit-one{width:390px;height:390px}.orbit-two{width:430px;height:430px}.visual-note{right:0;bottom:0}.hero-stamp{right:0;top:10px}.hero-bottom{margin-top:35px;font-size:7px;gap:15px}.ticker-track{justify-content:flex-start;gap:25px}.section{padding:78px 7%}.section-label{margin-bottom:32px}.about-grid,.learning-grid{grid-template-columns:1fr;gap:30px}.about-grid h2,.expertise-heading h2,.experience-heading h2,.projects-heading h2,.learning-grid h2{font-size:42px}.principles{grid-template-columns:1fr;gap:18px;margin-top:48px}.principles article{border-bottom:1px solid var(--line);padding-bottom:12px}.principles h3{margin-top:9px}.expertise-heading,.experience-heading,.projects-heading{display:block}.expertise-heading p,.experience-heading p,.projects-heading p{margin-top:20px}.expertise-grid{grid-template-columns:1fr}.skill-card{min-height:0}.skill-card p{min-height:0}.skill-card h3{margin-top:22px}.tech-strip{justify-content:flex-start}.tech-strip>span{width:100%}.timeline-item{grid-template-columns:1fr;gap:10px;padding:23px 0}.timeline-date{padding:0}.project-grid{grid-template-columns:1fr}.project-large{grid-column:auto}.project-card{min-height:280px}.learning-list{margin-top:8px}.contact-grid{grid-template-columns:1fr;gap:35px;padding-bottom:60px}.contact-inner{padding-top:78px}.contact-card{padding:23px}.footer{gap:14px;flex-wrap:wrap}.footer span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* IIM Lucknow programme and leadership-development feature */
+.learning-section{position:relative;overflow:hidden}
+.learning-status{display:flex;align-items:center;gap:9px;font:700 9px var(--mono);letter-spacing:.12em;color:#7d962b;margin:0 0 18px}
+.learning-status .status-dot{width:7px;height:7px}
+.iim-highlight{display:flex;align-items:center;gap:17px;margin-top:34px;padding:20px;background:#e9eddf;border-left:3px solid var(--lime);max-width:480px}
+.iim-mark{width:54px;height:54px;display:grid;place-content:center;text-align:center;background:#172638;color:#fff;font:700 12px/1.05 var(--display);letter-spacing:.04em;flex-shrink:0}
+.iim-mark b{font-size:18px;color:var(--lime)}
+.iim-overline{font:8px var(--mono);letter-spacing:.12em;color:#7d8c4a}
+.iim-highlight h3{font:700 15px/1.35 var(--display);margin:6px 0 4px;color:var(--ink)}
+.iim-highlight p{font-size:10px;color:#69747b;margin:0}
+.learning-detail{padding-top:5px}
+.learning-detail-title{font:700 18px var(--display);letter-spacing:-.03em;margin:0 0 12px;color:var(--ink)}
+.learning-detail-intro{font-size:12px;line-height:1.8;color:#6a747e;margin:0 0 20px;max-width:500px}
+.leadership-points{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.leadership-points li{display:flex;gap:15px;padding:15px 0;border-bottom:1px solid var(--line)}
+.leadership-points li>span{font:10px var(--mono);color:#8da533;padding-top:2px}
+.leadership-points b{display:block;font:700 12px var(--display);color:var(--ink);margin-bottom:4px}
+.leadership-points small{display:block;font:10px/1.6 var(--sans);color:#77818a}
+.learning-credentials{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:55px;padding-top:25px;border-top:1px solid var(--line)}
+.learning-credentials article{border:0;padding:0}
+@media(max-width:700px){.iim-highlight{padding:15px}.learning-credentials{grid-template-columns:1fr;gap:17px}.learning-detail{margin-top:15px}}

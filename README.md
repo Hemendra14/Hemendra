@@ -24,11 +24,14 @@ Then visit `http://localhost:8000`.
 5. Deploy. Vercel will serve `index.html` as a static site.
 6. For future changes, edit the files in GitHub and commit; Vercel will redeploy automatically.
 
+## Recent update — IIM Lucknow programme
+The Continuous Learning section now highlights that Hemendra is currently pursuing the Strategic Program in Project Management & Leadership at the Indian Institute of Management Lucknow. It explains the professional capabilities he is aiming to strengthen alongside his SAP experience: strategic project thinking, leadership and stakeholder alignment, planning and governance, and change and decision management. These are presented as development goals, not as claims of completed programme outcomes.
+
 ## Before publishing
 - The supplied CV lists ALIMCO as the current employer from 03 Dec 2025. The LinkedIn text supplied separately lists JBF Bahrain as current. The website uses the CV timeline and flags this for verification in the experience section. Confirm the current role and dates before making the site public.
 - Review the phone number and email shown in the contact section before publishing.
 - The website intentionally excludes sensitive personal details from the CV (date of birth, passport number, family details and home address).
-- The LinkedIn learning post mentions a Strategic Program in Project Management and Leadership at IIM Lucknow. This has been included as a learning item; confirm the exact programme title/status if desired.
+- The IIM Lucknow programme is presented as currently in progress. Confirm the official programme title and current status before publishing.
 - The portfolio does not claim SAP certifications beyond the learning achievements visible in the supplied LinkedIn text.
 
 ## Customisation
